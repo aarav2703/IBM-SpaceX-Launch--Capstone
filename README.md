@@ -1,5 +1,6 @@
-Capstone Project for Applied Data Science-Coursera(IBM)
 # SpaceX Falcon 9 Landing Prediction Project
+
+IBM Applied Data Science capstone completed through Coursera.
 
 
 
@@ -33,5 +34,5 @@ To run the project locally, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/aarav2703/IBM-Applied_Data_science.git
-   cd IBM-Applied_Data_science
+   git clone https://github.com/aarav2703/IBM-SpaceX-Launch--Capstone.git
+   cd IBM-SpaceX-Launch--Capstone
